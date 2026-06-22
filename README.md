@@ -3,17 +3,6 @@
 
 ---
 
-## 📌 Language Choice: **Python 3**
-
-| Option | Why we chose / rejected |
-|--------|------------------------|
-| **Python 3** ✅ | Built-in `threading`, `tkinter` GUI, runs on Windows/Mac/Linux with zero install |
-| C / C++ | Great for real OS but requires cross-compiler, GRUB bootloader, no GUI easily |
-| Java | Good but heavier setup, Swing is outdated |
-| Assembly | Real OS territory — too complex for a demo project |
-
-Python lets you **show all 7 OS concepts clearly** in a single GUI app that runs in class on any laptop.
-
 ---
 
 ## 🚀 How to Run
@@ -55,48 +44,8 @@ sudo dnf install python3-tkinter # Fedora
 
 ---
 
-## 🎓 Presentation Script (5–10 min)
 
-### Slide 1 — Intro
-> "We built SimOS — a simulated operating system in Python that demonstrates 7 core OS concepts in a live GUI."
-
-### Demo 1 — Boot (30 sec)
-> "When you launch SimOS, it simulates a boot sequence — BIOS POST, memory check, kernel loading, drive mount, I/O driver init — just like a real OS."
-
-### Demo 2 — CPU Scheduling (2 min)
-> "Go to Scheduler tab. We implemented three algorithms:
-> - **Round Robin**: each process gets a fixed time quantum
-> - **FCFS**: first come, first served
-> - **Priority**: lower number = higher priority
-> The Gantt chart shows progress bars per process. Switch the dropdown live."
-
-### Demo 3 — Multitasking (1 min)
-> "Add 3 processes from the Processes tab. You can see them in Ready → Running → Terminated states. The scheduler picks the next process automatically."
-
-### Demo 4 — Multithreading (1 min)
-> "In the Threads tab, click 'Spawn 5 Threads'. Each thread runs concurrently — you can see them interleaving in the log. Python's `threading` module mirrors real OS thread scheduling."
-
-### Demo 5 — Mouse & Keyboard (1 min)
-> "The I/O tab captures real mouse coordinates and movement on the canvas. The keyboard buffer records every key you press — simulating interrupt-driven I/O."
-
-### Demo 6 — Virtual Drive (1 min)
-> "The Drive tab is a shell for our virtual file system. Type `ls`, `mkdir`, `touch`, `write`, `cat` — it's a tree-based in-memory drive."
-
-### Closing
-> "All 7 OS concepts — boot, multithreading, multitasking, CPU scheduling, mouse, keyboard, drive — in one Python app."
-
----
-
-## 📂 File Structure
-
-```
-SimOS/
-└── simos.py          ← entire project (single file, ~500 lines)
-```
-
----
-
-## 🛠️ Extending the Project (if asked by professor)
+## 🛠️ Extending the Project
 
 - **Add Semaphores**: use `threading.Semaphore` for producer-consumer demo
 - **Add Memory Management**: simulate page tables with a dict
